@@ -7,47 +7,52 @@ body {
   background-color: #FEFCFB;
   color: #222;
 }
-
-/* Navbar */
-.navbar {
-  display: grid;
-  grid-template-columns: auto 1fr auto;
-  max-width: 1200px;
-  margin: 0 auto;
-  align-items: center;
-  padding: 20px 10%;
-  background: white;
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
 }
 
 .logo {
-  font-size: 1.5rem;
-  font-weight: bold;
-  color: black;
+    font-size: 1.5rem;
+    font-weight: bold;
 }
 
-nav ul {
-  display: flex;
-  justify-content: center;
-  list-style: none;
-  gap: 20px;
-  font-weight: normal;
+.main-nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 30px;
 }
 
-nav a {
-  text-decoration: none;
-  color: #444;
+.main-nav a {
+    text-decoration: none;
+    color: #555;
 }
 
+.auth-buttons {
+    display: flex;
+    gap: 15px;
+}
 
-.btn {
-  background-color: #FA7436;
-  color: white;
-  padding: 8px 16px;
-  border-radius: 4px;
+.login-btn {
+    text-decoration: none;
+    color: #555;
+    padding: 10px 20px;
 }
-.btn:hover{
-    box-shadow: #222;
+
+.signup-btn {
+    text-decoration: none;
+    background-color: #ff6f61; /* Orange color */
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 5px;
 }
+
 
 /* Hero */
 .hero {
@@ -324,4 +329,401 @@ nav a {
   color: #777;
   display: flex;
   justify-content: space-between;
+}
+
+/* Basic Reset & Body Styling */
+body {
+  font-family: Arial, sans-serif; /* Or your preferred font */
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Container for Centering */
+.container {
+  max-width: 1200px; /* Adjust as needed */
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Testimonials Section */
+.testimonials-section {
+  padding: 80px 0;
+  text-align: center;
+  background-color: #f9f9f9; /* Light background as seen in the image */
+}
+
+.testimonials-section h2 {
+  font-size: 3em;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.testimonials-section h2 .highlight {
+  color: #ff6f61; /* The orange/red color for "about us." */
+}
+
+.testimonials-section .subtitle {
+  font-size: 1.2em;
+  color: #777;
+  margin-bottom: 40px;
+}
+
+/* Testimonials Carousel */
+.testimonials-carousel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px; /* Space between cards and arrows */
+  position: relative; /* For positioning arrows if desired */
+}
+
+.carousel-arrow {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 50%;
+  padding: 15px 20px;
+  font-size: 1.5em;
+  cursor: pointer;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  transition: background-color 0.3s ease;
+}
+
+.carousel-arrow:hover {
+  background-color: #eee;
+}
+
+/* Testimonial Card */
+.testimonial-card {
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  padding: 30px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 400px; /* Adjust width as needed */
+}
+
+.testimonial-card .card-header {
+  display: flex;
+  align-items: flex-start; /* Align avatar and quote text */
+  margin-bottom: 20px;
+}
+
+.testimonial-card .avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 20px;
+}
+
+.testimonial-card .quote-text p {
+  font-size: 1.1em;
+  line-height: 1.6;
+  color: #555;
+  margin: 0;
+}
+
+.testimonial-card .card-footer {
+  margin-top: 20px;
+  border-top: 1px solid #eee;
+  padding-top: 15px;
+}
+
+.testimonial-card .author-name {
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.testimonial-card .author-location,
+.testimonial-card .author-title {
+  font-size: 0.9em;
+  color: #888;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .testimonials-carousel {
+    flex-direction: column;
+  }
+
+  .testimonial-card {
+    width: 90%;
+    margin-bottom: 20px;
+  }
+}
+
+
+
+/* Container for Centering */
+.container {
+  max-width: 1200px; /* Adjust as needed */
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Blog Section */
+.blog-section {
+  padding: 80px 0;
+  text-align: center;
+  background-color: #f9f9f9; /* Light background if consistent */
+}
+
+.blog-section h2 {
+  font-size: 3em;
+  color: #333;
+  margin-bottom: 50px; /* Space below the heading */
+}
+
+.blog-section h2 .highlight {
+  color: #ff6f61; /* The orange/red color */
+}
+
+/* Blog Posts Grid */
+.blog-posts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); /* Responsive grid */
+  gap: 30px; /* Space between cards */
+  justify-content: center; /* Center cards if they don't fill the row */
+  margin-bottom: 40px;
+}
+
+/* Blog Card */
+.blog-card {
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  overflow: hidden; /* Ensures image corners are rounded with parent */
+  text-align: left;
+  transition: transform 0.3s ease;
+}
+
+.blog-card:hover {
+  transform: translateY(-5px); /* Slight lift on hover */
+}
+
+.blog-card img {
+  width: 100%;
+  height: 200px; /* Fixed height for consistency */
+  object-fit: cover; /* Ensures image covers the area without distortion */
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+.blog-card .card-content {
+  padding: 20px;
+}
+
+.blog-card h3 {
+  font-size: 1.3em;
+  color: #333;
+  margin-top: 0;
+  margin-bottom: 10px;
+  line-height: 1.4;
+}
+
+.blog-card .post-date {
+  font-size: 0.9em;
+  color: #888;
+}
+
+/* Pagination Dots */
+.pagination-dots {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  background-color: #ccc;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.dot.active {
+  background-color: #ff6f61; /* Active dot color */
+  width: 25px; /* Wider active dot */
+  border-radius: 5px; /* Rounded rectangle for active dot */
+}
+
+.dot:hover {
+  background-color: #aaa;
+}
+
+/* Newsletter Section Styles */
+.newsletter-section {
+  background-color: #ff6f61; /* Orange color from the image */
+  padding: 80px 20px;
+  text-align: center;
+  color: #fff;
+  border-radius: 20px;
+  max-width: 1200px; /* Adjust max-width as needed */
+  margin: 40px auto;
+  position: relative;
+  overflow: hidden;
+}
+
+.newsletter-section h2 {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+}
+
+.subscribe-form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.email-input {
+  width: 100%;
+  padding: 15px 20px;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+}
+
+.subscribe-button {
+  background-color: #000;
+  color: #fff;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.subscribe-button:hover {
+  background-color: #333;
+}
+
+/* Footer Section Styles */
+.footer-section {
+  background-color: #fff;
+  padding: 60px 20px 20px;
+}
+
+.footer-columns {
+  display: flex;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto 40px;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.footer-column {
+  flex: 1;
+  min-width: 150px;
+}
+
+.footer-logo {
+  font-weight: bold;
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.footer-description {
+  font-size: 0.9rem;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 10px;
+}
+
+.social-icon {
+  width: 40px;
+  height: 40px;
+  background-color: #eee;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.social-icon:hover {
+  background-color: #ddd;
+}
+
+.footer-column h4 {
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-column ul li {
+  margin-bottom: 10px;
+}
+
+.footer-column ul li a {
+  text-decoration: none;
+  color: #555;
+  transition: color 0.3s ease;
+}
+
+.footer-column ul li a:hover {
+  color: #000;
+}
+
+.footer-bottom {
+  border-top: 1px solid #eee;
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.copyright,
+.terms-link {
+  font-size: 0.9rem;
+  color: #777;
+}
+
+.terms-link {
+  text-decoration: none;
+}
+
+@media (max-width: 768px) {
+  .footer-columns {
+    flex-direction: column;
+    text-align: center;
+  }
+  .footer-column {
+    margin-bottom: 20px;
+  }
+  .social-icons {
+    justify-content: center;
+  }
+  .subscribe-form {
+    flex-direction: column;
+  }
+  .subscribe-button {
+    width: 100%;
+  }
 }

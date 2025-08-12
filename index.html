@@ -7,24 +7,22 @@
     <link rel="stylesheet" href="./style.css" />
     </head>
     <body>
-
-        
-        <header class="navbar">
-    <div class="logo">Trabook <img src="./images/Vector.svg"</div>
-    <nav>
-      <ul>
-        <li><a href="#">Home</a></li>
-        <li><a href="#">About</a></li>
-        <li><a href="#">Destination</a></li>
-        <li><a href="#">Tour</a></li>
-        <li><a href="#">Blog</a></li>
-      </ul>
+        <header class="main-header">
+    <div class="logo">Trabook</div>
+    <nav class="main-nav">
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Destination</a></li>
+            <li><a href="#">Tour</a></li>
+            <li><a href="#">Blog</a></li>
+        </ul>
     </nav>
-    <div>
-    <button class="btn">Login</button>
-    <button class="btn">Sign up</button>
+    <div class="auth-buttons">
+        <a href="#" class="login-btn">Login</a>
+        <a href="#" class="signup-btn">Sign up</a>
     </div>
-  </header>
+</header>
 
   <!-- Hero Section -->
   <section class="hero">
@@ -188,5 +186,146 @@
         </div>
       </div>
     </div>
+  </div>
+</section>
+
+<section class="testimonials-section">
+  <div class="container">
+    <h2>What people say <span class="highlight">about us.</span></h2>
+    <p class="subtitle">Our Clients send up bunch of smiles with our services and we love them.</p>
+
+    <div class="testimonials-carousel">
+      <button class="carousel-arrow left-arrow">❮</button>
+
+      <div class="testimonial-card">
+        <div class="card-header">
+          <img src="path/to/mike-taylor-avatar.jpg" alt="Mike Taylor Avatar" class="avatar">
+          <div class="quote-text">
+            <p>"On the Windows talking pointed posture yet its express parties use. Sure last upon he same as knew next. Of believed or diverted no."</p>
+          </div>
+        </div>
+        <div class="card-footer">
+          <p class="author-name">Mike taylor</p>
+          <p class="author-location">Lohore, Pakistan</p>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="card-header">
+          <img src="path/to/chris-thomas-avatar.jpg" alt="Chris Thomas Avatar" class="avatar">
+          <div class="quote-text">
+            <p>"Another great testimonial goes here."</p>
+          </div>
+        </div>
+        <div class="card-footer">
+          <p class="author-name">Chris Thomas</p>
+          <p class="author-title">CEO of Red Button</p>
+        </div>
+      </div>
+
+      <button class="carousel-arrow right-arrow">❯</button>
+    </div>
+  </div>
+</section>
+
+<section class="blog-section">
+  <div class="container">
+    <h2>Get update with <span class="highlight">latest blog</span></h2>
+
+    <div class="blog-posts-grid">
+      <article class="blog-card">
+        <img src="./images/Image (8).png" alt="Blog Post Image 1">
+        <div class="card-content">
+          <h3>The Amazing Difference a Year of Travelling.</h3>
+          <p class="post-date">July 27, 2021</p>
+        </div>
+      </article>
+
+      <article class="blog-card">
+        <img src="./images/Image (9).png" alt="Blog Post Image 2">
+        <div class="card-content">
+          <h3>Travel far enough, you meet yourself.</h3>
+          <p class="post-date">July 27, 2021</p>
+        </div>
+      </article>
+
+      <article class="blog-card">
+        <img src="./images/Image (10).png" alt="Blog Post Image 3">
+        <div class="card-content">
+          <h3>How to Save Money While Visiting Africa.</h3>
+          <p class="post-date">July 27, 2021</p>
+        </div>
+      </article>
+
+      <article class="blog-card">
+        <img src="./images/Image (11).png" alt="Blog Post Image 4">
+        <div class="card-content">
+          <h3>Reflections on 5 Months of Travel: Time to Hang.</h3>
+          <p class="post-date">July 27, 2021</p>
+        </div>
+      </article>
+    </div>
+
+    <div class="pagination-dots">
+      <span class="dot active"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+    </div>
+  </div>
+</section>
+
+<div class="newsletter-section">
+  <div class="newsletter-content">
+    <h2>Subscribe and get exclusive deals & offer</h2>
+    <div class="subscribe-form">
+      <input type="email" placeholder="Enter your mail" class="email-input">
+      <button type="submit" class="subscribe-button">Subscribe</button>
+    </div>
+  </div>
+</div>
+
+<section class="footer-section">
+  <div class="footer-columns">
+    <div class="footer-column">
+      <div class="footer-logo">Trabook</div>
+      <p class="footer-description">Book your trip in minute, get full Control for much longer.</p>
+      <div class="social-icons">
+        <a href="#" class="social-icon">F</a>
+        <a href="#" class="social-icon">T</a>
+        <a href="#" class="social-icon">I</a>
+      </div>
+    </div>
+    
+    <div class="footer-column">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Logistic</a></li>
+        <li><a href="#">Privacy & Policy</a></li>
+      </ul>
+    </div>
+    
+    <div class="footer-column">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="#">Help/FAQ</a></li>
+        <li><a href="#">Press</a></li>
+        <li><a href="#">Affiliates</a></li>
+      </ul>
+    </div>
+    
+    <div class="footer-column">
+      <h4>More</h4>
+      <ul>
+        <li><a href="#">Press Centre</a></li>
+        <li><a href="#">Our Blog</a></li>
+        <li><a href="#">Low fare tips</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p class="copyright">Copyright, Trabook 2022. All rights reserved.</p>
+    <a href="#" class="terms-link">Terms & Conditions</a>
   </div>
 </section>
